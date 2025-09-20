@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boeing 737 və 747 Ailələri</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="il_fullxfull.4521919342_db6s.avif">
+    <style>
+         :root {
+            --bg-color: #f8f9fa;
+            --text-color: #000000;
+            --card-bg: #ffffff;
+            --section-bg: #ffffff;
+            --navbar-bg: #343a40;
+            --navbar-text: #ffffff;
+            --footer-bg: #343a40;
+            --footer-text: #ffffff;
+            --hero-bg: url('https://smokeongo.co.za/wp-content/uploads/2021/08/SAAAA.jpg');
+        }
+        
+        [data-theme="dark"] {
+            --bg-color: #1a1a1a;
+            --text-color: #ffffff;
+            --card-bg: #2c2c2c;
+            --section-bg: #222222;
+            --navbar-bg: #1a1a1a;
+            --navbar-text: #ffffff;
+            --footer-bg: #1a1a1a;
+            --footer-text: #ffffff;
+            --hero-bg: url('https://smokeongo.co.za/wp-content/uploads/2021/08/SAAAA.jpg');
+        }
+        
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: Arial, sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), var(--hero-bg);
+            background-size: cover;
+            background-position: center;
+            color: var(--navbar-text);
+            padding: 100px 0;
+            text-align: center;
+            transition: background 0.3s ease;
+        }
+        
+        .hero-section.fallback {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), linear-gradient(45deg, #343a40, #6c757d);
+        }
+        
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+            width: 100%;
+        }
+        
+        .navbar {
+            background-color: var(--navbar-bg);
+            transition: background-color 0.3s ease;
+        }
+        
+        .navbar-brand,
+        .nav-link {
+            color: var(--navbar-text) !important;
+            transition: color 0.3s ease;
+        }
+        
+        .card {
+            margin-bottom: 20px;
+            background-color: var(--card-bg);
+            transition: background-color 0.3s ease;
+        }
+        
+        .card-body {
+            min-height: 250px;
+            color: var(--text-color);
+            transition: color 0.3s ease;
+        }
+        
+        .bg-light {
+            background-color: var(--section-bg) !important;
+            transition: background-color 0.3s ease;
+        }
+        
+        .footer {
+            background-color: var(--footer-bg);
+            color: var(--footer-text);
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        
+        .theme-toggle {
+            cursor: pointer;
+            font-size: 1.2rem;
+            padding: 0.5rem;
+            background: none;
+            border: none;
+            color: var(--navbar-text);
+            transition: color 0.3s ease;
+        }
+        
+        .theme-toggle:hover {
+            color: #cccccc;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Boeing Təyyarələri</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#boeing737">Boeing 737 Ailəsi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#boeing747">Boeing 747 Ailəsi</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="theme-toggle" id="themeToggle" title="Gecə/Gündüz Rejimi">
+                            <span id="themeIcon">☀️</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-section" id="heroSection">
+        <div class="container">
+            <h1>Boeing 737 və 747 Ailələri</h1>
+            <p>Efsanəvi təyyarə modelləri haqqında ətraflı məlumat əldə edin</p>
+        </div>
+    </div>
+
+    <!-- Boeing 737 Family Section -->
+    <section id="boeing737" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Boeing 737 Ailəsi</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Lufthansa_Boeing_737-100_at_Manchester_Airport_in_1972.jpg/960px-Lufthansa_Boeing_737-100_at_Manchester_Airport_in_1972.jpg?20110121232048" class="card-img-top" alt="Boeing 737-100" loading="lazy"
+                            onerror="this.src='https://via.placeholder.com/300x200?text=Boeing+737-100'; console.error('Failed to load Boeing 737-100 image');">
+                        <div class="card-body">
+                            <h5 class="card-title">Boeing 737-100</h5>
+                            <p class="card-text" id="boeing737-100-info">Boeing 737-100, 737 seriyasının ilk modelidir. 1967-ci ildə ilk uçuşunu etmişdir. Maksimum sərnişin tutumu 124 nəfərdir.</p>
+                            <button class="btn btn-primary" onclick="changeInfo('boeing737-100')">Daha Çox Məlumat</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/South_African_Airlink_Boeing_737-200_Advanced_Smith.jpg/1024px-South_African_Airlink_Boeing_737-200_Advanced_Smith.jpg" class="card-img-top" alt="Boeing 737-200" loading="lazy" onerror="this.src='https://via.placeholder.com/300x200?text=Boeing+737-200'; console.error('Failed to load Boeing 737-200 image');">
+                        <div class="card-body">
+                            <h5 class="card-title">Boeing 737-200</h5>
+                            <p class="card-text" id="boeing737-200-info">737-200, 737-100-ün təkmilləşdirilmiş versiyasıdır. Daha güclü mühərriklər və 136 sərnişin tutumu ilə fərqlənir.</p>
+                            <button class="btn btn-primary" onclick="changeInfo('boeing737-200')">Daha Çox Məlumat</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://storage.googleapis.com/stateless-the-airchive/2024/06/acbdc2d1-boeing-737-fleet-fly-by.jpg" class="card-img-top" alt="Boeing 737 Classic" loading="lazy" onerror="this.src='https://via.placeholder.com/300x200?text=Boeing+737+Classic'; console.error('Failed to load Boeing 737 Classic image');">
+                        <div class="card-body">
+                            <h5 class="card-title">Boeing 737 Classic (300/400/500)</h5>
+                            <p class="card-text" id="boeing737-classic-info">737 Classic seriyası (300/400/500) 1980-ci illərdə təqdim edildi. Daha yaxşı yanacaq səmərəliliyi və 188-ə qədər sərnişin tutumu təklif edir.</p>
+                            <button class="btn btn-primary" onclick="changeInfo('boeing737-classic')">Daha Çox Məlumat</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://aviet.aero/wp-content/uploads/2022/11/Boeing-B737-NG.jpg" class="card-img-top" alt="Boeing 737 NG" loading="lazy" onerror="this.src='https://via.placeholder.com/300x200?text=Boeing+737+NG'; console.error('Failed to load Boeing 737 NG image');">
+                        <div class="card-body">
+                            <h5 class="card-title">Boeing 737 NG (600/700/800/900)</h5>
+                            <p class="card-text" id="boeing737-ng-info">737 Next Generation (NG) seriyası müasir avionika və təkmilləşdirilmiş mühərriklərlə 1990-cı illərdə təqdim edildi. 215-ə qədər sərnişin daşıya bilir.</p>
+                            <button class="btn btn-primary" onclick="changeInfo('boeing737-ng')">Daha Çox Məlumat</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://assets.skiesmag.com/wp-content/uploads/2018/07/Boeing_737_MAX_8-1.jpg" class="card-img-top" alt="Boeing 737 MAX" loading="lazy" onerror="this.src='https://via.placeholder.com/300x200?text=Boeing+737+MAX'; console.error('Failed to load Boeing 737 MAX image');">
+                        <div class="card-body">
+                            <h5 class="card-title">Boeing 737 MAX</h5>
+                            <p class="card-text" id="boeing737-max-info">737 MAX, ən son modeldir, yanacaq səmərəliliyi və ekoloji cəhətdən təmiz texnologiyalarla fərqlənir. 230 sərnişinə qədər daşıya bilir.</p>
+                            <button class="btn btn-primary" onclick="changeInfo('boeing737-max')">Daha Çox Məlumat</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="boeing747" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Boeing 747 Ailəsi</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://www.airwar.ru/image/idop/aliner/b747-100/b747-100-3.jpg" class="card-img-top" alt="Boeing 747-100" loading="lazy" onerror="this.src='https://via.placeholder.com/300x200?text=Boeing+747-100'; console.error('Failed to load Boeing 747-100 image');">
+                        <div class="card-body">
+                            <h5 class="card-title">Boeing 747-100</h5>
+                            <p class="card-text" id="boeing747-100-info">Boeing 747-100, 1969-cu ildə ilk uçuşunu etmişdir. "Jumbo Jet" kimi tanınır və 366 sərnişin tutumuna malikdir.</p>
+                            <button class="btn btn-primary" onclick="changeInfo('boeing747-100')">Daha Çox Məlumat</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://images.aircharterservice.com/global/aircraft-guide/group-charter/boeing-747-400-1.jpg" class="card-img-top" alt="Boeing 747-200" loading="lazy" onerror="this.src='https://via.placeholder.com/300x200?text=Boeing+747-200'; console.error('Failed to load Boeing 747-200 image');">
+                        <div class="card-body">
+                            <h5 class="card-title">Boeing 747-200</h5>
+                            <p class="card-text" id="boeing747-200-info">747-200, təkmilləşdirilmiş mühərriklər və daha uzun məsafə ilə fərqlənir. 480 sərnişinə qədər daşıya bilir.</p>
+                            <button class="btn btn-primary" onclick="changeInfo('boeing747-200')">Daha Çox Məlumat</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://www.boeing-747.com/_Media/boeing-747-300_med-2.jpeg" class="card-img-top" alt="Boeing 747-300" loading="lazy" onerror="this.src='https://via.placeholder.com/300x200?text=Boeing+747-300'; console.error('Failed to load Boeing 747-300 image');">
+                        <div class="card-body">
+                            <h5 class="card-title">Boeing 747-300</h5>
+                            <p class="card-text" id="boeing747-300-info">747-300, yuxarı göyərtənin genişləndirilməsi ilə fərqlənir. Maksimum 496 sərnişin tutumuna malikdir.</p>
+                            <button class="btn btn-primary" onclick="changeInfo('boeing747-300')">Daha Çox Məlumat</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/British_Airways_G-BNLU-2008-09-13-YVR.jpg" class="card-img-top" alt="Boeing 747-400" loading="lazy" onerror="this.src='https://via.placeholder.com/300x200?text=Boeing+747-400'; console.error('Failed to load Boeing 747-400 image');">
+                        <div class="card-body">
+                            <h5 class="card-title">Boeing 747-400</h5>
+                            <p class="card-text" id="boeing747-400-info">747-400, müasir avionika və yanacaq səmərəliliyi ilə 1988-ci ildə təqdim edildi. 660 sərnişinə qədər daşıya bilir.</p>
+                            <button class="btn btn-primary" onclick="changeInfo('boeing747-400')">Daha Çox Məlumat</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://www.boeing.com/content/theboeingcompany/us/en/commercial/747-8/_jcr_content/root/container/container_1204990377/hero_teaser.coreimg.jpeg/1705982128711/home.jpeg" class="card-img-top" alt="Boeing 747-8" loading="lazy" onerror="this.src='https://via.placeholder.com/300x200?text=Boeing+747-8'; console.error('Failed to load Boeing 747-8 image');">
+                        <div class="card-body">
+                            <h5 class="card-title">Boeing 747-8</h5>
+                            <p class="card-text" id="boeing747-8-info">747-8, ən son modeldir, yük və sərnişin daşımaları üçün optimallaşdırılıb. 605 sərnişin tutumuna malikdir.</p>
+                            <button class="btn btn-primary" onclick="changeInfo('boeing747-8')">Daha Çox Məlumat</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer text-white text-center py-3">
+        <p>&copy; 2025 Boeing Təyyarələri. Bütün hüquqlar qorunur.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Theme Toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const body = document.body;
+        const heroSection = document.getElementById('heroSection');
+
+        if (localStorage.getItem('theme') === 'dark') {
+            body.setAttribute('data-theme', 'dark');
+            themeIcon.textContent = '🌙';
+        } else {
+            body.setAttribute('data-theme', 'light');
+            themeIcon.textContent = '☀️';
+        }
+
+        themeToggle.addEventListener('click', () => {
+            if (body.getAttribute('data-theme') === 'dark') {
+                body.setAttribute('data-theme', 'light');
+                themeIcon.textContent = '☀️';
+                localStorage.setItem('theme', 'light');
+            } else {
+                body.setAttribute('data-theme', 'dark');
+                themeIcon.textContent = '🌙';
+                localStorage.setItem('theme', 'dark');
+            }
+            checkHeroImage();
+        });
+
+        function checkHeroImage() {
+            const heroImg = new Image();
+            heroImg.src = 'https://smokeongo.co.za/wp-content/uploads/2021/08/SAAAA.jpg';
+            heroSection.classList.remove('fallback');
+            heroImg.onload = () => {
+                console.log('Hero image loaded successfully: ' + heroImg.src);
+                heroSection.style.backgroundImage = `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('${heroImg.src}')`;
+            };
+            heroImg.onerror = () => {
+                console.error('Failed to load hero image: ' + heroImg.src);
+                heroSection.classList.add('fallback');
+                setTimeout(checkHeroImage, 5000);
+            };
+        }
+
+        document.addEventListener('DOMContentLoaded', checkHeroImage);
+
+        document.querySelectorAll('.card-img-top').forEach(img => {
+            img.addEventListener('load', () => {
+                console.log(`Image loaded successfully: ${img.src}`);
+            });
+            img.addEventListener('error', () => {
+                console.error(`Failed to load image: ${img.src}`);
+                img.src = `https://via.placeholder.com/300x200?text=${img.alt.replace(/ /g, '+')}`;
+            });
+        });
+
+        function changeInfo(model) {
+            const info = {
+                'boeing737-100': [
+                    'Boeing 737-100, 737 seriyasının ilk modelidir. 1967-ci ildə ilk uçuşunu etmişdir. Maksimum sərnişin tutumu 124 nəfərdir.',
+                    'Qısa məsafəli uçuşlar üçün nəzərdə tutulmuşdur və sadə dizaynı ilə seçilirdi.',
+                    'İlk müştəri Lufthansa olub, 1968-ci ildə xidmətə başlayıb.'
+                ],
+                'boeing737-200': [
+                    '737-200, 737-100-ün təkmilləşdirilmiş versiyasıdır. Daha güclü mühərriklər və 136 sərnişin tutumu ilə fərqlənir.',
+                    'Daha uzun məsafələr üçün optimallaşdırılıb və qeyri-standart pistlərdə işləyə bilirdi.',
+                    '1970-1980-ci illərdə geniş istifadə olunub.'
+                ],
+                'boeing737-classic': [
+                    '737 Classic seriyası (300/400/500) 1980-ci illərdə təqdim edildi. Daha yaxşı yanacaq səmərəliliyi və 188-ə qədər sərnişin tutumu təklif edir.',
+                    'CFM56 mühərrikləri ilə təchiz olunub, bu da səs-küyü azaldıb.',
+                    'Regional uçuşlar üçün ideal seçimdir.'
+                ],
+                'boeing737-ng': [
+                    '737 Next Generation (NG) seriyası müasir avionika və təkmilləşdirilmiş mühərriklərlə 1990-cı illərdə təqdim edildi. 215-ə qədər sərnişin daşıya bilir.',
+                    'Uçuş məsafəsi və sərnişin rahatlığı baxımından təkmilləşdirilib.',
+                    '737-800, NG seriyasının ən populyar modelidir.'
+                ],
+                'boeing737-max': [
+                    '737 MAX, ən son modeldir, yanacaq səmərəliliyi və ekoloji cəhətdən təmiz texnologiyalarla fərqlənir. 230 sərnişinə qədər daşıya bilir.',
+                    'LEAP-1B mühərrikləri ilə təchiz olunub, 20% yanacaq qənaəti təmin edir.',
+                    'Müasir kokpit və sərnişin salonu ilə təchiz olunub.'
+                ],
+                'boeing747-100': [
+                    'Boeing 747-100, 1969-cu ildə ilk uçuşunu etmişdir. "Jumbo Jet" kimi tanınır və 366 sərnişin tutumuna malikdir.',
+                    'Uzun məsafəli uçuşlar üçün inqilabi bir təyyarə idi.',
+                    'İlk müştəri Pan Am olub.'
+                ],
+                'boeing747-200': [
+                    '747-200, təkmilləşdirilmiş mühərriklər və daha uzun məsafə ilə fərqlənir. 480 sərnişinə qədər daşıya bilir.',
+                    'Yük daşımaları üçün də istifadə olunurdu.',
+                    '1971-ci ildə xidmətə daxil olub.'
+                ],
+                'boeing747-300': [
+                    '747-300, yuxarı göyərtənin genişləndirilməsi ilə fərqlənir. Maksimum 496 sərnişin tutumuna malikdir.',
+                    'Daha çox sərnişin daşımaq üçün optimallaşdırılıb.',
+                    '1983-cü ildə istifadəyə verilib.'
+                ],
+                'boeing747-400': [
+                    '747-400, müasir avionika və yanacaq səmərəliliyi ilə 1988-ci ildə təqdim edildi. 660 sərnişinə qədər daşıya bilir.',
+                    'Uçuş məsafəsi 13,450 km-ə qədərdir.',
+                    'Dünyanın ən populyar 747 modelidir.'
+                ],
+                'boeing747-8': [
+                    '747-8, ən son modeldir, yük və sərnişin daşımaları üçün optimallaşdırılıb. 605 sərnişin tutumuna malikdir.',
+                    'GEnx mühərrikləri ilə təchiz olunub, yanacaq səmərəliliyi artırılıb.',
+                    '2011-ci ildə xidmətə daxil olub.'
+                ]
+            };
+
+            const infoText = info[model][Math.floor(Math.random() * info[model].length)];
+            document.getElementById(`${model}-info`).textContent = infoText;
+        }
+    </script>
+</body>
+
+</html>
